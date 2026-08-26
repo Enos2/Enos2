@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Enos Omondi Omenda</h1>
 
 <h3 align="center">
-Full-Stack Developer • Software Engineer • Problem Solver 🇰🇪
+Full-Stack Developer • Software Engineer • Building Modern Web Applications 🇰🇪
 </h3>
 
 <p align="center">
@@ -14,20 +14,148 @@ Full-Stack Developer • Software Engineer • Problem Solver 🇰🇪
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Full-Stack Developer from Kenya** who enjoys building practical, scalable, and user-focused software.
+I'm a passionate **Full-Stack Developer from Kenya** focused on building modern, scalable, and user-focused software applications.
 
-I work across both **frontend and backend development**, with experience building web applications, APIs, mobile applications, and cloud-connected systems.
+I enjoy working across the entire development lifecycle — from designing responsive interfaces and building REST APIs to implementing authentication, database systems, cloud deployments, and application architecture.
 
-* 🔭 Currently working on **[Narra](https://github.com/Enos2/Narra.git)**
-* 🌱 Currently learning **Laravel**
-* 💻 Interested in **Software Engineering, Full-Stack Development, Cloud Computing, and Data Engineering**
-* 🚀 I enjoy turning ideas into functional applications
-* 📚 Always learning new technologies and improving my development skills
+* 🔭 Currently working on **[Narra](https://github.com/Enos2/Narra)** — a pay-per-view video streaming platform
+* 🌱 Currently learning **React.js**
+* 💻 Experienced in **Full-Stack Web Development**
+* 🚀 Interested in **Software Engineering, Cloud Computing, APIs, and Data Engineering**
+* 🧩 Enjoy building applications that solve real-world problems
 * 📫 Reach me at **[enosomenda1@gmail.com](mailto:enosomenda1@gmail.com)**
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🚀 Featured Project
+
+# 🎬 Narra — Video Streaming Platform
+
+**Narra** is a modern **pay-per-view video streaming platform** designed for content creators, viewers, and platform administrators.
+
+The platform allows creators to upload and monetize video content, supports live streaming, and provides administrators with powerful tools for managing users, content, permissions, and platform activity.
+
+### 🌐 Live Demo
+
+**Website:** https://narraplay.onrender.com
+
+**Backend API:** https://narra-q4p4.onrender.com
+
+**Source Code:** https://github.com/Enos2/Narra
+
+---
+
+## ✨ Narra Features
+
+### 🔐 Authentication & User Management
+
+* User registration and login
+* Password reset functionality
+* JWT-based authentication
+* Secure password hashing with bcrypt
+* Session management
+* Account status management
+* Protected routes
+
+### 👥 Role-Based Access Control
+
+Narra implements a multi-level permission system:
+
+* **User** — Regular viewers
+* **Support Admin** — Support and administrative functions
+* **Platform Admin** — Content and platform management
+* **Super Admin** — Full administrative access
+
+Administrators can manage roles and permissions while protected routes prevent unauthorized access.
+
+### 🎥 Video & Streaming
+
+* Video uploads
+* Video titles, descriptions, thumbnails, and files
+* Admin video approval workflow
+* Video rejection system
+* Trending video feeds
+* Live video feeds
+* Pay-per-view content
+* Purchase handling
+* Live streaming
+* Real-time viewer support
+
+### 💳 Pay-Per-View
+
+Narra is designed around a **pay-per-view content model**, allowing creators to monetize premium video content.
+
+The platform includes functionality for handling content purchases and restricting access to paid content.
+
+### 🛡️ Admin Dashboard
+
+The administrative system provides platform-wide management tools including:
+
+* Total users
+* Total videos
+* Live streams
+* Admin activity
+* User management
+* Video management
+* Live stream management
+* Role management
+* Audit logs
+* Inactive administrator detection
+* Forced logout for inactive administrators
+
+### 📱 Modern Frontend
+
+The Narra frontend is built with:
+
+* React 18
+* Vite
+* Tailwind CSS
+* React Router
+* Context API
+* Protected routes
+* Responsive UI
+* Dynamic video feeds
+* Notifications
+* User account management
+
+---
+
+## 🛠️ Narra Tech Stack
+
+### Frontend
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS"/>
+</p>
+
+**React 18 • Vite • Tailwind CSS • React Router • Context API**
+
+### Backend
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/>
+</p>
+
+**Node.js • Express.js • REST APIs • JWT • bcrypt**
+
+### Database
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45" alt="MongoDB"/>
+</p>
+
+**MongoDB • Mongoose**
+
+### Deployment
+
+**Render • MongoDB**
+
+---
+
+## 🧰 Languages & Tools
 
 ### Languages
 
@@ -35,7 +163,6 @@ I work across both **frontend and backend development**, with experience buildin
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40" alt="PHP"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
 </p>
@@ -44,14 +171,14 @@ I work across both **frontend and backend development**, with experience buildin
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS"/>
 </p>
 
-### Backend & Frameworks
+### Backend
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" alt="Node.js"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40" alt="Express"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40" alt="PHP"/>
 </p>
 
 ### Databases & Cloud
@@ -72,33 +199,27 @@ I work across both **frontend and backend development**, with experience buildin
 
 ---
 
-## 🚀 Featured Projects
-
-### 🎬 Narra
-
-A video streaming platform project focused on delivering a modern media experience.
-
-**Technologies:** React • Node.js • Firebase • JavaScript
-
-🔗 [View Narra on GitHub](https://github.com/Enos2/Narra.git)
-
----
+## 📂 Other Projects
 
 ### 🧠 Atlas OS
 
-An experimental personal AI assistant and operating-system-style automation platform designed around modular architecture, memory, automation, plugins, and voice interaction.
+An experimental personal AI assistant and automation platform built around a modular architecture.
 
 **Technologies:** Python • SQLite • AI • Automation
 
-🔗 [View Atlas OS on GitHub](https://github.com/Enos2/AtlasOS)
+🔗 [View Atlas OS](https://github.com/Enos2/AtlasOS)
 
 ---
 
-### ⚽ Sports & Data Projects
+## 📊 GitHub Statistics
 
-I've also worked on applications involving sports data, APIs, mobile development, and interactive user interfaces.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=enos2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Enos's GitHub Stats" />
+</p>
 
-**Technologies:** React Native • JavaScript • Python • APIs • Firebase
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enos2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
@@ -122,34 +243,15 @@ I've also worked on applications involving sports data, APIs, mobile development
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=enos2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Enos's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enos2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-## 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Enos2/Enos2/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
-</p>
-
----
-
-## 💡 My Development Philosophy
+## 💡 Development Philosophy
 
 > **Build. Learn. Improve. Repeat.**
 
-I believe good software is not just about writing code — it's about solving problems, creating useful experiences, and continuously improving.
+I believe great software is about more than writing code. It's about understanding problems, designing effective solutions, creating useful experiences, and continuously improving.
 
 ---
 
 <p align="center">
   <b>Thanks for visiting my profile! 🚀</b>
 </p>
+
