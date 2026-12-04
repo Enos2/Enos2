@@ -25,34 +25,34 @@ My goal is to build reliable, maintainable, and useful software — not just app
 
 ## 🛠️ Technology Stack
 
-**Languages**
+### Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,python" alt="JavaScript, TypeScript, HTML, CSS and Python" />
 </p>
 
-**Frontend Development**
+### Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite and Tailwind CSS" />
 </p>
 
-**Backend Development**
+### Backend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
 </p>
 
-**Databases**
+### Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB and PostgreSQL" />
 </p>
 
-**Development Tools & Platforms**
+### Development Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel" alt="Git, GitHub, Postman, VS Code, Render and Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel" alt="Git, GitHub, Postman, Visual Studio Code, Render and Vercel" />
 </p>
 
 ---
@@ -111,11 +111,17 @@ A ticketing platform designed to connect event organisers with customers through
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Enos2&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"
+    alt="Enos's GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Enos2&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=Enos2&amp;theme=tokyonight&amp;hide_border=true"
+    alt="Enos's GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -124,18 +130,18 @@ A ticketing platform designed to connect event organisers with customers through
 
 I'm open to software development opportunities, collaboration, and interesting technical projects.
 
-<p>
+<p align="center">
   <a href="https://enos-omenda.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/Enos2">
-    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:enosomenda1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
   </a>
   <a href="https://www.topcoder.com/members/00100">
-    <img src="https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge&logo=topcoder&logoColor=white" alt="Topcoder" />
+    <img src="https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge&amp;logo=topcoder&amp;logoColor=white" alt="Topcoder" />
   </a>
 </p>
 
