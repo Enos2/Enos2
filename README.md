@@ -1,98 +1,146 @@
-<h1 align="center">Hi 👋, I'm Enos Omondi Omenda</h1>
+# Hi, I'm Enos Omondi Omenda 👋
 
-<h3 align="center">Full-Stack Developer from Kenya 🇰🇪</h3>
+### Full-Stack Software Developer | Kenya 🇰🇪
 
-<p align="center">
-  <a href="https://enos-omenda.web.app/">🌐 Portfolio</a> •
-  <a href="https://github.com/Enos2">💻 GitHub</a> •
-  <a href="mailto:enosomenda1@gmail.com">📧 Email</a>
-</p>
+I design and build web and mobile applications, focusing on practical solutions, scalable backend systems, intuitive user experiences, and secure application architecture.
+
+I enjoy taking ideas from concept to implementation — developing frontend interfaces, backend APIs, database systems, authentication, and application functionality.
+
+[🌐 Portfolio](https://enos-omenda.web.app/) · [💻 GitHub](https://github.com/Enos2) · [📧 Email](mailto:enosomenda1@gmail.com)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Full-Stack Developer** who enjoys building modern, scalable, and user-focused applications.
+- 💻 Full-Stack Software Developer focused on web and mobile application development.
+- 🏗️ Building and maintaining real-world software projects.
+- ⚙️ Interested in backend engineering, API development, databases, and system architecture.
+- 🔐 Interested in application security, authentication, and access control.
+- 📱 Exploring cross-platform application development.
+- 🌱 Continuously improving my software engineering skills.
 
-I work across frontend and backend development, building applications from responsive user interfaces to APIs, databases, authentication, and deployment.
-
-* 🔭 Currently working on **[Narra](https://github.com/Enos2/Narra)**, a video streaming platform
-* 🌱 Currently learning **React.js**
-* 💻 Full-Stack Web Development
-* 🚀 Interested in **Software Engineering, Cloud Computing, APIs & Data Engineering**
-* 🧠 Always learning and exploring new technologies
-* 🌐 **Portfolio:** [enos-omenda.web.app](https://enos-omenda.web.app/)
-* 📫 **Email:** [enosomenda1@gmail.com](mailto:enosomenda1@gmail.com)
+My goal is to build reliable, maintainable, and useful software — not just applications that look good, but systems that work.
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Technology Stack
 
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" alt="Node.js"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40" alt="Express"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40" alt="MongoDB"/>
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" alt="Firebase"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40" alt="Git"/>
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40" alt="Postman"/>
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,python" alt="JavaScript, TypeScript, HTML, CSS and Python" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite and Tailwind CSS" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB and PostgreSQL" />
+</p>
+
+**Development Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel" alt="Git, GitHub, Postman, VS Code, Render and Vercel" />
 </p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### 🎬 Narra
+### 🎬 [Narra](https://github.com/Enos2/Narra)
 
-A full-stack **pay-per-view video streaming platform** built with React, Node.js, Express, MongoDB, Vite, and Tailwind CSS.
+**Video Streaming & Creator Platform**
 
-Features include authentication, role-based access control, video uploads, live streaming, and platform administration.
+A full-stack streaming platform designed around video content, live streaming, and creator monetization.
 
-🌐 **Live:** [narraplay.onrender.com](https://narraplay.onrender.com)
+- Video content and creator-focused features.
+- User authentication and role-based access.
+- Video uploads and streaming infrastructure.
+- Platform administration and content management.
 
-💻 **Repository:** [github.com/Enos2/Narra](https://github.com/Enos2/Narra)
+**Technologies:** React, Node.js, Express.js, MongoDB and streaming technologies.
+
+[View Repository](https://github.com/Enos2/Narra) · [Visit Platform](https://narraplay.onrender.com)
+
+### 📍 [E-Marks the Spot](https://github.com/Enos2/E-Marks-the-Spot)
+
+**Location-Based Social & Adventure Platform**
+
+A web and mobile platform built around location memories, social discovery, and GPS-based treasure hunts.
+
+- Location-based memories and interactive maps.
+- GPS trails and location privacy controls.
+- Social interactions and user profiles.
+- Treasure hunts with checkpoints and location verification.
+- Emergency assistance features.
+
+**Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL and Expo.
+
+[View Repository](https://github.com/Enos2/E-Marks-the-Spot)
+
+### 🎟️ [Ticket Take It](https://github.com/Enos2/ticket-take-it)
+
+**Event Ticketing & Management Platform**
+
+A ticketing platform designed to connect event organisers with customers through ticket discovery, purchasing, and verification.
+
+- Event creation and management.
+- Ticket categories and pricing.
+- Payment integration architecture.
+- QR-based ticket verification.
+- Organiser and administrator management.
+
+**Technologies:** TypeScript, React, Node.js and PostgreSQL.
+
+[View Repository](https://github.com/Enos2/ticket-take-it)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=enos2&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Enos's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enos2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Enos2&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p align="left">
-<a href="https://enos-omenda.web.app/">
-<img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+I'm open to software development opportunities, collaboration, and interesting technical projects.
 
-<a href="https://github.com/Enos2">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.topcoder.com/members/00100">
-<img src="https://img.shields.io/badge/Topcoder-29B8E6?style=for-the-badge&logo=topcoder&logoColor=white" alt="Topcoder"/>
-</a>
-
-<a href="mailto:enosomenda1@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+<p>
+  <a href="https://enos-omenda.web.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/Enos2">
+    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:enosomenda1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.topcoder.com/members/00100">
+    <img src="https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge&logo=topcoder&logoColor=white" alt="Topcoder" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <b>Building ideas into software 🚀</b>
+  **Turning ideas into functional software. 🚀**
 </p>
