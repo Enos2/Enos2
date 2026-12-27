@@ -68,6 +68,8 @@ A platform designed to simplify event creation, ticket sales, and ticket verific
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
+![GitHub Streak](https://streak-stats.demolab.com/?user=Enos2&theme=tokyonight&hide_border=true)
+
 ---
 
 ## Background
