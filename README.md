@@ -1,59 +1,68 @@
 # Hi, I'm Enos Omondi Omenda 👋
 
-### Full-Stack Software Developer | Kenya 🇰🇪
+### Full-Stack Software Engineer | Building Web & Mobile Applications | Kenya 🇰🇪
 
-I design and build web and mobile applications, focusing on practical solutions, scalable backend systems, intuitive user experiences, and secure application architecture.
+I design, develop, and maintain full-stack software products — from intuitive frontend experiences to secure backend systems, database architecture, APIs, and application infrastructure.
 
-I enjoy taking ideas from concept to implementation — developing frontend interfaces, backend APIs, database systems, authentication, and application functionality.
+My work focuses on transforming ideas into functional software, with particular interests in backend engineering, system architecture, application security, and scalable application development.
 
-[🌐 Portfolio](https://enos-omenda.web.app/) · [💻 GitHub](https://github.com/Enos2) · [📧 Email](mailto:enosomenda1@gmail.com)
+\<p>   \<a href="[https://enos-omenda.web.app/](https://enos-omenda.web.app/)">🌐 Portfolio\</a> ·   \<a href="[https://github.com/Enos2](https://github.com/Enos2)">💻 GitHub\</a> ·   \<a href="mailto\:enosomenda1\@gmail.com">📧 Email\</a> \</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💻 Full-Stack Software Developer focused on web and mobile application development.
-- 🏗️ Building and maintaining real-world software projects.
-- ⚙️ Interested in backend engineering, API development, databases, and system architecture.
-- 🔐 Interested in application security, authentication, and access control.
-- 📱 Exploring cross-platform application development.
-- 🌱 Continuously improving my software engineering skills.
+- Full-Stack Software Engineer focused on building complete software products.
+- Experienced in developing frontend applications, backend APIs, and database-driven systems.
+- Building platforms involving streaming, digital payments, location intelligence, and social interactions.
+- Interested in secure authentication, authorization, data protection, and system architecture.
+- Working with web technologies and cross-platform mobile development.
+- Comfortable working across the software development lifecycle, from planning and implementation to testing and deployment.
 
-My goal is to build reliable, maintainable, and useful software — not just applications that look good, but systems that work.
+**My engineering philosophy:** Build software that solves real problems, has a solid technical foundation, and can grow beyond its initial implementation.
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technical Skills
 
-### Languages
+### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,python" alt="JavaScript, TypeScript, HTML, CSS and Python" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css](https://skillicons.dev/icons?i=js,ts,python,html,css)" alt="JavaScript, TypeScript, Python, HTML and CSS" />
+\</p>
 
-### Frontend Development
+### Frontend Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite and Tailwind CSS" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind](https://skillicons.dev/icons?i=react,vite,tailwind)" alt="React, Vite and Tailwind CSS" />
+\</p>
 
-### Backend Development
+### Backend Engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Node.js and Express" /> \</p>
 
-### Databases
+### Databases & Data Management
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB and PostgreSQL" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,prisma](https://skillicons.dev/icons?i=postgres,mongodb,prisma)" alt="PostgreSQL, MongoDB and Prisma" />
+\</p>
+
+### Mobile & Application Infrastructure
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,docker,cloudflare](https://skillicons.dev/icons?i=react,docker,cloudflare)" alt="React, Docker and Cloudflare" />
+\</p>
+
+- Expo and React Native
+- PostgreSQL and PostGIS
+- REST API development
+- JWT authentication and role-based access control
+- Payment integrations and transaction processing
+- Media uploads and video streaming infrastructure
 
 ### Development Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel" alt="Git, GitHub, Postman, Visual Studio Code, Render and Vercel" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel,firebase](https://skillicons.dev/icons?i=git,github,postman,vscode,render,vercel,firebase)" alt="Git, GitHub, Postman, VS Code, Render, Vercel and Firebase" /> \</p>
 
 ---
 
@@ -61,92 +70,125 @@ My goal is to build reliable, maintainable, and useful software — not just app
 
 ### 🎬 [Narra](https://github.com/Enos2/Narra)
 
-**Video Streaming & Creator Platform**
+**Video Streaming & Creator Monetization Platform**
 
-A full-stack streaming platform designed around video content, live streaming, and creator monetization.
+A full-stack pay-per-view streaming platform designed to give creators a platform to publish and monetize video content while providing viewers with a modern streaming experience.
 
-- Video content and creator-focused features.
-- User authentication and role-based access.
-- Video uploads and streaming infrastructure.
-- Platform administration and content management.
+**Engineering highlights:**
 
-**Technologies:** React, Node.js, Express.js, MongoDB and streaming technologies.
+- Video uploads, media processing and streaming infrastructure.
+- User authentication and hierarchical role-based access control.
+- Pay-per-view content and purchasing workflows.
+- Live streaming capabilities.
+- Administrative dashboards and content moderation.
+- Guest access and session management.
 
-[View Repository](https://github.com/Enos2/Narra) · [Visit Platform](https://narraplay.onrender.com)
+**Technologies:** React, Node.js, Express, MongoDB, Socket.IO, FFmpeg, HLS.js and Cloudinary.
 
-### 📍 [E-Marks the Spot](https://github.com/Enos2/E-Marks-the-Spot)
+[Repository](https://github.com/Enos2/Narra) · [Live Platform](https://narrasea.onrender.com)
+
+---
+
+### 📍 [E Marks the Spot](https://github.com/Enos2/e-marks-the-spot-demo)
 
 **Location-Based Social & Adventure Platform**
 
-A web and mobile platform built around location memories, social discovery, and GPS-based treasure hunts.
+A web and mobile application built around location memories, social discovery, GPS exploration, and interactive treasure hunts.
 
-- Location-based memories and interactive maps.
-- GPS trails and location privacy controls.
-- Social interactions and user profiles.
-- Treasure hunts with checkpoints and location verification.
-- Emergency assistance features.
+**Engineering highlights:**
 
-**Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL and Expo.
+- GPS-based location memories and interactive maps.
+- PostGIS-powered geographic data management.
+- Location privacy, approximate positioning and access controls.
+- Social feeds, collections, followers and interactions.
+- GPS-verified treasure hunts and leaderboards.
+- Emergency assistance and trusted-contact workflows.
+- AI-powered recommendations and assistance.
+- Role-based administration and moderation.
 
-[View Repository](https://github.com/Enos2/E-Marks-the-Spot)
+**Technologies:** React, TypeScript, Node.js, Express, PostgreSQL, PostGIS, Expo and Cloudinary.
+
+[Active Development Repository](https://github.com/Enos2/e-marks-the-spot-demo) · [Original Repository](https://github.com/Enos2/E-Marks-the-Spot)
+
+---
 
 ### 🎟️ [Ticket Take It](https://github.com/Enos2/ticket-take-it)
 
-**Event Ticketing & Management Platform**
+**Event Ticketing, Payments & Management Platform**
 
-A ticketing platform designed to connect event organisers with customers through ticket discovery, purchasing, and verification.
+A ticketing platform designed for the Kenyan market, connecting event organisers and customers through event discovery, secure payments, ticket purchasing and verification.
+
+**Engineering highlights:**
 
 - Event creation and management.
-- Ticket categories and pricing.
-- Payment integration architecture.
-- QR-based ticket verification.
-- Organiser and administrator management.
+- Early-bird, group, VIP and regular ticket categories.
+- Inventory reservation with transactional overselling protection.
+- Paystack and M-Pesa payment integration architecture.
+- QR-based ticket generation and verification.
+- Idempotent payment processing and refund management.
+- Seller dashboards and administrative controls.
+- Automated testing of concurrent purchasing scenarios.
 
-**Technologies:** TypeScript, React, Node.js and PostgreSQL.
+**Technologies:** TypeScript, React, Node.js, PostgreSQL, Prisma, Vitest, Paystack and M-Pesa.
 
 [View Repository](https://github.com/Enos2/ticket-take-it)
 
 ---
 
-## 📊 GitHub Activity
+## 🧠 Engineering Interests
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Enos2&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"
-    alt="Enos's GitHub Statistics"
-  />
-</p>
+- Backend architecture and scalable APIs.
+- Database design and transaction management.
+- Application security and identity management.
+- Geographic information systems and location intelligence.
+- Payment processing and financial transaction workflows.
+- Real-time communication and streaming infrastructure.
+- AI integration into practical software products.
+- Cross-platform application development.
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Enos2&amp;theme=tokyonight&amp;hide_border=true"
-    alt="Enos's GitHub Contribution Streak"
-  />
-</p>
+---
+
+## 🎓 Education & Professional Background
+
+- **Diploma in Computer Science** — Zetech University (2021–2022).
+- **IT Assistant** — Zetech University (2022).
+- **Cybersecurity Training** — Communications Authority of Kenya, KE-CIRT/CC and NPKI (2023).
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Enos2\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Enos2\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Enos2&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Enos2\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to software development opportunities, collaboration, and interesting technical projects.
+I'm open to software engineering opportunities, technical collaborations, and projects where I can contribute to building meaningful software.
 
-<p align="center">
-  <a href="https://enos-omenda.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/Enos2">
-    <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:enosomenda1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.topcoder.com/members/00100">
-    <img src="https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge&amp;logo=topcoder&amp;logoColor=white" alt="Topcoder" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://enos-omenda.web.app/](https://enos-omenda.web.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:enosomenda1\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.topcoder.com/members/00100](https://www.topcoder.com/members/00100)">
+&#x20;   \<img src="[https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge&logo=topcoder&logoColor=white](https://img.shields.io/badge/Topcoder-Profile-29B8E6?style=for-the-badge\&logo=topcoder\&logoColor=white)" alt="Topcoder" />
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center">
-  **Turning ideas into functional software. 🚀**
-</p>
+\<p align="center">
+
+**Building systems. Solving problems. Turning ideas into software. 🚀**
+
+\</p>
