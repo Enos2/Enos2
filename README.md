@@ -64,11 +64,20 @@ A platform designed to simplify event creation, ticket sales, and ticket verific
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Enos2&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
-![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Enos2&theme=tokyonight&hide_border=true)
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+    </td>
+  </tr>
+</table>
 
 ---
 
