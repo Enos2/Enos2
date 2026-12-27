@@ -1,14 +1,15 @@
+
 # Enos Omenda
 
 **Full-Stack Developer | Software Engineer | Product Builder**
 
-I build practical software products, from web applications and APIs to platforms with authentication, payments, location services, and real-world workflows.
+I build practical software products, from web applications and APIs to platforms involving authentication, payments, location services, and real-world workflows.
 
 [Portfolio](https://enos-omenda.web.app/) · [GitHub](https://github.com/Enos2) · [Email](mailto:enosomenda1@gmail.com)
 
 ---
 
-### Tech Stack
+## Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -21,51 +22,63 @@ I build practical software products, from web applications and APIs to platforms
 
 ---
 
-### Featured Projects
+## Featured Projects
 
-**[Narra](https://github.com/Enos2/Narra)**
+### Narra
+**Video Streaming & Creator Monetization Platform**
 
-A video streaming and creator platform focused on content discovery and monetization.
+A streaming platform focused on content discovery, creators, and monetization.
 
 - Video uploads, streaming, and content management.
 - User authentication and role-based access.
 - Creator monetization and payment workflows.
+- Administrative and platform management features.
 
-**[E-Marks the Spot](https://github.com/Enos2/e-marks-the-spot-demo)**
+[View Repository](https://github.com/Enos2/Narra)
 
-A location-based social platform for recording places, sharing experiences, and exploring the world.
+### E-Marks the Spot
+**Location-Based Social & Adventure Platform**
+
+A platform for recording visited places, preserving memories, and discovering the world.
 
 - GPS-powered location marking and travel trails.
 - Interactive maps and location privacy controls.
 - Social features, collections, and treasure hunts.
+- Web and mobile application development.
 
-**[Ticket Take It](https://github.com/Enos2/ticket-take-it)**
+[View Repository](https://github.com/Enos2/e-marks-the-spot-demo)
 
-An event ticketing platform designed to simplify event management and ticket verification.
+### Ticket Take It
+**Event Ticketing & Management Platform**
+
+A platform designed to simplify event creation, ticket sales, and ticket verification.
 
 - Event creation and ticket management.
 - Payment processing and reservation workflows.
 - QR-based ticket verification.
+- Reliable ticket and transaction handling.
+
+[View Repository](https://github.com/Enos2/ticket-take-it)
 
 ---
 
-### Background
+## GitHub Statistics
 
-- Diploma in Computer Science — Zetech University.
-- IT Assistant — Zetech University.
-- Cybersecurity Training — Communications Authority of Kenya.
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true)
 
----
-
-### GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Enos2&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Enos2&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 ---
 
-### Connect
+## Background
+
+- **Education:** Diploma in Computer Science — Zetech University (2021–2022).
+- **Experience:** IT Assistant — Zetech University (2022).
+- **Training:** Cybersecurity — Communications Authority of Kenya (KE-CIRT/CC and NPKI, 2023).
+
+---
+
+## Let's Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-orange?style=for-the-badge)](https://enos-omenda.web.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Enos2-black?style=for-the-badge&logo=github)](https://github.com/Enos2)
